@@ -27,26 +27,26 @@
 
 ---
 
-### Core Disciplines & Telemetry
+### Core Disciplines
 
 ```
-[01] Autonomous Perception & ADAS  -> Spiking Neural Networks (SNN), sub-33ms real-time inference (30+ FPS), ISO 26262 ASIL-B compliance
-[02] Edge Acceleration & C++       -> Zero-copy pybind11 native bridges, TensorRT / ONNX Runtime, CUDA kernels on NVIDIA Jetson Orin Nano
-[03] Quantitative Alpha & Risk     -> Market/sector-residualized returns, continuous event-decay kernels, forward-filtered regime HMMs
-[04] Multimodal Edge Intelligence  -> Autonomous multispectral/SAR processing, real-time WGS84 GIS projection, offline telemetry resilience
+[01] Autonomous Perception & ADAS  -> Spiking Neural Networks (SNN), real-time edge inference
+[02] Edge Acceleration & C++       -> Zero-copy pybind11 bridges, TensorRT / ONNX Runtime, CUDA on NVIDIA Jetson
+[03] Equity Research & Systems     -> US equity signal pipelines, SEC filing/news analysis, market regime tracking
+[04] Multimodal Edge Intelligence  -> Multispectral/SAR processing, WGS84 GIS export, offline telemetry buffering
 ```
 
 ---
 
 ### Flagship Systems
 
-| System | Architecture & Specification | Stack | Repository |
+| System | Description | Stack | Repository |
 | :--- | :--- | :--- | :--- |
-| **Canopy AI** | Autonomous drone edge compute for precision agriculture & environmental anomaly detection. Multispectral/SAR sensor intake, structural difference calculus with native C++ bridge, and georeferenced WGS84 prescription maps on Jetson Orin Nano. | `C++`, `PyTorch`, `ONNX`, `Jetson` | [canopy-ai](https://github.com/wwwrryyy/canopy-ai) |
-| **Stockman (QARE-MM)** | Institutional-grade multi-modal quantitative alpha & risk engine. Sample-efficient swing trading with cross-sectional rank normalization, microstructure & overnight decomposition, and variance-sorted HMM regimes. | `Python`, `PyG`, `LightGBM`, `HMM` | [stockman](https://github.com/wwwrryyy/stockman) |
-| **ADAS & Autonomous Vision** | Safety-critical adverse weather perception pipeline. Real-time Spiking Neural Networks (SNNs) for noise filtering, scene reconstruction, hazard detection, and pixel-wise anomaly calculus under 33ms latency budget. | `C++`, `pybind11`, `SNN`, `ASIL-B` | [ADAS Perception](https://github.com/wwwrryyy) |
-| **Medical Diagnostics AI** | High-precision medical imaging diagnostic pipeline with temperature-scaled confidence gating, calibrated uncertainty routing, and deterministic edge verification. | `PyTorch`, `Edge AI`, `Inference` | [medical-imaging](https://github.com/wwwrryyy/medical-imaging) |
-| **CAI (Chartered AI)** | Autonomous tax intelligence agent fusing multimodal document vision (Gemma 3) with deterministic, budget-verified financial calculation engines. | `FastAPI`, `Gemma 3`, `Multimodal` | [cai](https://github.com/wwwrryyy/cai-chartered-artificial-intelligence) |
+| **Canopy AI** | Drone edge compute for crop health monitoring, anomaly detection, and WGS84 prescription maps on Jetson Orin Nano. | `C++`, `PyTorch`, `ONNX`, `Jetson` | [canopy-ai](https://github.com/wwwrryyy/canopy-ai) |
+| **Stockman** | Multi-modal US equity signal and risk engine with SEC filing/news integration and market regime tracking. | `Python`, `PyG`, `LightGBM`, `HMM` | [stockman](https://github.com/wwwrryyy/stockman) |
+| **ADAS & Autonomous Vision** | Adverse weather perception pipeline using SNNs for image restoration, hazard detection, and real-time C++/Python inference. | `C++`, `pybind11`, `SNN`, `ONNX` | [adas](https://github.com/wwwrryyy/adas) |
+| **Medical Diagnostics AI** | Retinal OCT image enhancement, lesion detection, and diagnostic triage pipeline for edge environments. | `PyTorch`, `Edge AI`, `ONNX` | [medical-imaging](https://github.com/wwwrryyy/medical-imaging) |
+| **CAI (Chartered AI)** | Indian tax assistant combining Form 16 document extraction with Old vs. New regime tax comparison. | `FastAPI`, `Ollama`, `React` | [cai](https://github.com/wwwrryyy/cai-chartered-artificial-intelligence) |
 
 ---
 
